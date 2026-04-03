@@ -27,4 +27,4 @@ std = ["serde?/std", "sha3?/std"]
 [dependencies]
 ethaddr-macros = { version = "0.1.1", path = "macros", optional = true }
 serde = { version = "1", default-features = false, optional = true }
-sha3 = { version = "0.10", default-features = false, optional = true }
+sha3 = { version = "0.11", default-features = false, optional = true }
