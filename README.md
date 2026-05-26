@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This repository has moved to https://github.com/nlordell/ethprim-rs/tree/main/ethaddr.
+
 # Implementation of Ethereum public addresses for Rust.
 
 This crate provides an `Address` type for representing Ethereum public
